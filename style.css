@@ -464,6 +464,25 @@ section p + p { margin-top: 16px; }
   color: var(--gray-800);
   max-width: none;
 }
+.exp-extra[hidden] {
+  display: none;
+}
+.exp-toggle {
+  margin-top: 12px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--gray-1000);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  cursor: pointer;
+}
+.exp-toggle:hover,
+.exp-toggle:focus-visible {
+  text-decoration: underline;
+}
 
 /* ===== CERTIFICATIONS ===== */
 .cert-list {
